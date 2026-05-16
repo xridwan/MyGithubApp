@@ -1,0 +1,62 @@
+# Gradle
+.gradle/
+.gradle-local/
+build/
+**/build/
+captures/
+
+# Local Android SDK config
+local.properties
+
+# Android Studio / IntelliJ
+.idea/
+*.iml
+*.ipr
+*.iws
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Native build outputs
+.cxx/
+**/.cxx/
+externalNativeBuild/
+**/externalNativeBuild/
+
+# Generated files
+*.apk
+*.aab
+*.ap_
+*.dex
+*.class
+*.hprof
+app/release/
+
+# Signing keys and secret config
+*.jks
+*.keystore
+keystore.properties
+signing.properties
+secret.properties
+secrets.properties
+*.key
+*.pem
+*.p12
+
+# Environment files
+.env
+.env.*
+*.env
+
+# Firebase / third-party local configs
+google-services.json
+fabric.properties
+crashlytics.properties
+
+# Misc caches
+.kotlin/
+.mvn/
